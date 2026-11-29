@@ -39,11 +39,13 @@ p{margin:.5em 0}
 .marke{display:flex;align-items:center;gap:10px;font-family:var(--kopf);font-weight:750;font-size:1.1rem;color:var(--tinte);text-decoration:none}
 .marke .pips{gap:3px}.marke .pip{width:9px;height:9px}
 .leiste nav{display:flex;gap:4px;margin-left:auto;flex-wrap:wrap}
-.leiste nav a{color:var(--schiefer);text-decoration:none;padding:6px 7px;border-radius:var(--rund-klein);font-size:.95rem;white-space:nowrap}
+.leiste nav a{color:var(--schiefer);text-decoration:none;padding:6px 5px;border-radius:var(--rund-klein);font-size:.92rem;white-space:nowrap}
 .leiste nav a:hover{background:var(--hauch);color:var(--tinte)}
 .thema-knopf{display:inline-flex;align-items:center;justify-content:center;width:34px;height:32px;border:1px solid var(--linie);
 border-radius:var(--rund-klein);background:transparent;color:var(--tinte);cursor:pointer;padding:0}
 .thema-knopf:hover{background:var(--hauch)}
+a.thema-knopf{text-decoration:none}
+@media (max-width:340px){.ig-knopf{display:none}}
 .leiste a.sprache{border:1px solid var(--linie);font-weight:700;font-size:.85rem;color:var(--tinte);text-decoration:none;
 padding:5px 10px;border-radius:var(--rund-klein);margin-left:-8px}
 .leiste a.sprache:hover{background:var(--hauch)}
