@@ -39,7 +39,7 @@ p{margin:.5em 0}
 .marke{display:flex;align-items:center;gap:10px;font-family:var(--kopf);font-weight:750;font-size:1.1rem;color:var(--tinte);text-decoration:none}
 .marke .pips{gap:3px}.marke .pip{width:9px;height:9px}
 .leiste nav{display:flex;gap:4px;margin-left:auto;flex-wrap:wrap}
-.leiste nav a{color:var(--schiefer);text-decoration:none;padding:6px 10px;border-radius:var(--rund-klein);font-size:.95rem;white-space:nowrap}
+.leiste nav a{color:var(--schiefer);text-decoration:none;padding:6px 7px;border-radius:var(--rund-klein);font-size:.95rem;white-space:nowrap}
 .leiste nav a:hover{background:var(--hauch);color:var(--tinte)}
 .thema-knopf{display:inline-flex;align-items:center;justify-content:center;width:34px;height:32px;border:1px solid var(--linie);
 border-radius:var(--rund-klein);background:transparent;color:var(--tinte);cursor:pointer;padding:0}
@@ -778,6 +778,27 @@ button.fav[aria-pressed=true]{background:#d9a520;border-color:#d9a520;color:#1c2
 .kz-raster .kz{background:var(--papier);border:1px solid var(--linie);border-radius:var(--rund-klein);padding:10px 12px}
 .kz-raster .kz b{display:block;font:800 1.5rem/1.1 var(--kopf)}.kz-raster .kz span{font-size:.8rem;color:var(--schiefer)}
 .neu-tag{margin-bottom:18px}.neu-tag h3{font-size:1rem;margin-bottom:6px}.neu-tag ul{margin:0;padding-left:20px}.neu-tag li{margin:4px 0}
+.nw-kopf{display:flex;justify-content:space-between;align-items:flex-end;gap:16px;flex-wrap:wrap}.nw-knoepfe{display:flex;gap:8px;flex-wrap:wrap}
+.nw-abschn{padding-top:8px;padding-bottom:8px}.nw-h2{font-size:1.15rem;margin:8px 0 12px}
+.nw-high{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:12px}
+.nw-karte{background:var(--papier);border:1px solid var(--linie);border-radius:var(--rund);padding:16px 18px;display:flex;flex-direction:column;gap:6px;text-decoration:none;color:var(--text)}
+a.nw-karte:hover{border-color:var(--blau)}.nw-karte small{color:var(--schiefer);font-size:.8rem}.nw-karte b{font-size:1.02rem}
+.nw-karte span{color:var(--schiefer);font-size:.92rem;line-height:1.45}
+.nw-karte .nw-tag-neu{align-self:flex-start;font-size:.72rem;font-weight:700;padding:2px 8px;border-radius:99px;background:var(--gut-hauch);color:var(--gut);line-height:1.4}
+.nw-filter{display:flex;gap:6px;flex-wrap:wrap;margin:0 0 12px}
+.nw-filter button{font:inherit;font-size:.85rem;padding:6px 12px;border-radius:99px;border:1px solid var(--linie);background:var(--papier);color:var(--schiefer);cursor:pointer}
+.nw-filter button.an{background:var(--blau);border-color:var(--blau);color:#fff}
+.nw-tag{display:grid;grid-template-columns:110px 1fr;gap:16px;padding:14px 0;border-top:1px solid var(--linie)}
+.nw-datum{font-weight:700;font-size:.95rem}.nw-datum small{display:block;color:var(--schiefer);font-weight:400;font-size:.8rem}
+.nw-ein{display:flex;gap:10px;align-items:baseline;padding:4px 0;flex-wrap:wrap}.nw-ein[hidden],.nw-tag[hidden],.nw-mehr[hidden]{display:none}
+.nw-art{flex:0 0 auto;font-size:.72rem;font-weight:700;padding:2px 8px;border-radius:6px;min-width:84px;text-align:center}
+.a-seite{background:color-mix(in srgb,var(--blau) 18%,transparent);color:var(--blau)}
+.a-turnier{background:color-mix(in srgb,var(--offen) 20%,transparent);color:var(--offen)}
+.a-auf,.a-neu{background:var(--gut-hauch);color:var(--gut)}
+.a-wunsch,.a-liga{background:color-mix(in srgb,#9b6fd6 20%,transparent);color:#9b6fd6}
+.nw-ein a{color:var(--text)}.nw-zus{color:var(--schiefer);font-variant-numeric:tabular-nums;white-space:nowrap}.nw-zus b{color:var(--gut)}
+.nw-mehr summary{color:var(--blau);font-size:.9rem;cursor:pointer;margin-top:4px}
+@media (max-width:640px){.nw-tag{grid-template-columns:1fr;gap:6px}.nw-art{min-width:0}}
 
 .kt-hinweis{background:var(--papier);border:1px solid var(--linie);border-left:4px solid var(--blau);border-radius:var(--rund-klein);padding:10px 14px;margin:14px 0 0;font-size:.92rem;max-width:72ch}
 .kt-gruppe{margin-bottom:10px}.kt-label{display:block;font-size:.8rem;color:var(--schiefer);font-weight:600;margin-bottom:4px}
