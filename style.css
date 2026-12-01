@@ -879,6 +879,7 @@ a.nw-karte:hover{border-color:var(--blau)}.nw-karte small{color:var(--schiefer);
 .mt-grenzen h2{margin:0 0 8px;font-size:1.15rem}.mt-grenzen p{margin:0 0 8px;max-width:70ch}
 .mt-links{display:flex;flex-wrap:wrap;gap:8px 18px;margin:4px 0 0!important}.mt-links a{font-weight:600}
 .mt-titel{margin:0 0 12px}
+.md-info{background:var(--hauch);border-left:4px solid var(--blau);border-radius:var(--rund-klein);padding:12px 14px;margin:10px 0 4px;line-height:1.5}
 @media (max-width:860px){.mt-schritte{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
 @media (max-width:480px){.mt-schritte{grid-template-columns:minmax(0,1fr)}}
 .st-unten{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:14px}
