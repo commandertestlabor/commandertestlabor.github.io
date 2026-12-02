@@ -3,4 +3,4 @@ Disallow: /e/
 Disallow: /en/e/
 Disallow: /p/
 Allow: /
-Sitemap: https://commandertestlabor.github.io/sitemap.xml
+Sitemap: https://commandertestlabor.com/sitemap.xml
