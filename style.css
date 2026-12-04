@@ -860,6 +860,20 @@ a.nw-karte:hover{border-color:var(--blau)}.nw-karte small{color:var(--schiefer);
 .rl-klassen a{padding:7px 14px;border-radius:999px;border:1px solid var(--linie);background:var(--papier);color:var(--tinte);text-decoration:none;font-weight:600;font-size:.92rem;white-space:nowrap}
 .rl-klassen a:hover{border-color:var(--blau)}.rl-klassen a[aria-current=page]{background:var(--blau);border-color:var(--blau);color:var(--papier)}
 .rl-kennzahlen{margin:0 0 18px}
+.rl-kennzahlen{grid-template-columns:repeat(3,1fr)}
+.rl-klassen{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;padding-bottom:4px;-webkit-mask-image:linear-gradient(90deg,#000 90%,transparent);mask-image:linear-gradient(90deg,#000 90%,transparent)}
+.rl-klassen::-webkit-scrollbar{display:none}.rl-klassen a{flex:0 0 auto}
+details.rl-bew-box{margin:4px 16px 14px}details.rl-bew-box>summary{cursor:pointer;padding:11px 14px;border:1px solid var(--linie);border-radius:var(--rund-klein);font-weight:600}
+details.rl-bew-box .rl-bewegung{margin:10px 0 0}details.rl-bew-box .rl-bewegung>b{display:none}
+@media (max-width:760px){.rl-kennzahlen .kennzahl small{display:none}
+#rangliste .podium{grid-template-columns:repeat(3,1fr);gap:8px;margin:0 0 22px;align-items:stretch}
+#rangliste .podium .platz,#rangliste .podium .platz:first-child{height:auto;aspect-ratio:auto;min-height:0}
+#rangliste .podium .platz img{position:static;height:72px;width:100%;object-fit:cover}
+#rangliste .podium .platz .nachweis{display:none}
+#rangliste .podium .platz .inhalt{position:static;padding:6px 8px}
+#rangliste .podium .platz .inhalt *{font-size:12px;line-height:1.25}
+#rangliste .podium .platz .inhalt>*:first-child{font-size:20px}
+#rangliste .podium .platz .inhalt img,#rangliste .podium .platz .inhalt svg{display:none}}
 .st-wege{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
 .st-weg{display:flex;flex-direction:column;gap:6px;padding:20px 22px;background:var(--papier);border:1px solid var(--linie);border-radius:var(--rund);color:var(--tinte);text-decoration:none;transition:border-color .15s,transform .15s}
 .st-weg:hover,.st-weg:focus-visible{border-color:var(--blau);transform:translateY(-2px)}
