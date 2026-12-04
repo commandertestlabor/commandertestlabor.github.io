@@ -790,6 +790,8 @@ a.nw-karte:hover{border-color:var(--blau)}.nw-karte small{color:var(--schiefer);
 .nw-filter{display:flex;gap:6px;flex-wrap:wrap;margin:0 0 12px}
 .nw-filter button{font:inherit;font-size:.85rem;padding:6px 12px;border-radius:99px;border:1px solid var(--linie);background:var(--papier);color:var(--schiefer);cursor:pointer}
 .nw-filter button.an{background:var(--blau);border-color:var(--blau);color:#fff}
+.usd{display:block;font-size:.78em;color:var(--schiefer);font-weight:400;white-space:nowrap}
+.usd-kopf{font-weight:400;color:var(--schiefer);font-size:.6em}.usd-hin{font-size:.88rem;color:var(--schiefer);margin-top:6px}
 .nw-tag{display:grid;grid-template-columns:110px 1fr;gap:16px;padding:14px 0;border-top:1px solid var(--linie)}
 .nw-datum{font-weight:700;font-size:.95rem}.nw-datum small{display:block;color:var(--schiefer);font-weight:400;font-size:.8rem}
 .nw-ein{display:flex;gap:10px;align-items:baseline;padding:4px 0;flex-wrap:wrap}.nw-ein[hidden],.nw-tag[hidden],.nw-mehr[hidden]{display:none}
