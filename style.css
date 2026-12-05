@@ -108,6 +108,7 @@ text-decoration:none;aspect-ratio:4/3;isolation:isolate}
 font:inherit;font-weight:700;color:var(--blau);cursor:pointer}.alle-knopf:hover{background:var(--blau-hell)}
 .zeige-alle .alle-knopf{display:none}
 .ws-zeit{margin:10px 0 0;padding-left:18px;line-height:1.6}
+.ws-lauf{display:flex;align-items:center;gap:10px;margin:8px 0 0}.ws-balken{flex:1;max-width:220px;height:8px;border-radius:99px;background:var(--hauch);box-shadow:inset 0 0 0 1px var(--linie);overflow:hidden}.ws-balken i{display:block;height:100%;border-radius:99px;background:var(--blau)}
 .vg-warn{margin:10px 0 0;padding:8px 12px;border-radius:8px;background:var(--hauch);font-size:.9rem}
 .vg-tab tr.vg-text td{font-size:.86rem;line-height:1.35}
 .mo-frage{margin:16px 0 0;font-weight:600;color:var(--schiefer)}
