@@ -10,7 +10,7 @@
 <link rel="canonical" href="https://commandertestlabor.com/commander/killian-decisive-mentor-precons.html"><meta name="theme-color" content="#2a5ca6">
 <link rel="alternate" hreflang="de" href="https://commandertestlabor.com/commander/killian-decisive-mentor-precons.html"><link rel="alternate" hreflang="en" href="https://commandertestlabor.com/en/commander/killian-decisive-mentor-precons.html">
 <link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2064%2064%22%3E%3Ccircle%20cx%3D%2232%22%20cy%3D%2212%22%20r%3D%229%22%20fill%3D%22%23f4edcf%22%20stroke%3D%22%23c9bd8c%22%20stroke-width%3D%222%22/%3E%3Ccircle%20cx%3D%2252%22%20cy%3D%2227%22%20r%3D%229%22%20fill%3D%22%233e7cc0%22/%3E%3Ccircle%20cx%3D%2244%22%20cy%3D%2251%22%20r%3D%229%22%20fill%3D%22%233b3640%22/%3E%3Ccircle%20cx%3D%2220%22%20cy%3D%2251%22%20r%3D%229%22%20fill%3D%22%23cf4b2c%22/%3E%3Ccircle%20cx%3D%2212%22%20cy%3D%2227%22%20r%3D%229%22%20fill%3D%22%233c8c55%22/%3E%3C/svg%3E"><link rel="alternate" type="application/rss+xml" title="CommanderTestLabor" href="../feed.xml">
-<link rel="stylesheet" href="../style.css?v=3a1ee661"><script data-goatcounter="https://commandertestlabor.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script></head>
+<link rel="stylesheet" href="../style.css?v=9b16a33c"><script data-goatcounter="https://commandertestlabor.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script></head>
 <body>
 <header class="leiste"><div class="rahmen">
 <a class="marke" href="../index.html"><span class="pips" title="Farbidentität: Weiß, Blau, Schwarz, Rot, Grün" aria-label="Farbidentität: Weiß, Blau, Schwarz, Rot, Grün"><i class="pip mw"></i><i class="pip mu"></i><i class="pip mb"></i><i class="pip mr"></i><i class="pip mg"></i></span>CommanderTestLabor</a>
@@ -45,7 +45,7 @@
 <div class="block"><h3>Teuerste Karten</h3><div class="balken"><div class="name" title="Land Tax">Land Tax</div><div class="spur"><span class="wert" style="width:80.0%"></span><span class="zahl" style="left:calc(80.0% + 8px)">11,87 €</span></div><div class="name" title="Turbulent Moor">Turbulent Moor</div><div class="spur"><span class="wert" style="width:41.8%"></span><span class="zahl" style="left:calc(41.8% + 8px)">6,20 €</span></div><div class="name" title="Animate Dead">Animate Dead</div><div class="spur"><span class="wert" style="width:40.9%"></span><span class="zahl" style="left:calc(40.9% + 8px)">6,07 €</span></div><div class="name" title="Inkshield">Inkshield</div><div class="spur"><span class="wert" style="width:37.7%"></span><span class="zahl" style="left:calc(37.7% + 8px)">5,60 €</span></div><div class="name" title="Ghostly Prison">Ghostly Prison</div><div class="spur"><span class="wert" style="width:29.0%"></span><span class="zahl" style="left:calc(29.0% + 8px)">4,31 €</span></div><div class="name" title="War Room">War Room</div><div class="spur"><span class="wert" style="width:13.5%"></span><span class="zahl" style="left:calc(13.5% + 8px)">2,00 €</span></div><div class="name" title="Eclipsed Steppe">Eclipsed Steppe</div><div class="spur"><span class="wert" style="width:11.4%"></span><span class="zahl" style="left:calc(11.4% + 8px)">1,69 €</span></div><div class="name" title="Changing Loyalty">Changing Loyalty</div><div class="spur"><span class="wert" style="width:11.2%"></span><span class="zahl" style="left:calc(11.2% + 8px)">1,66 €</span></div></div></div>
 </div></div></div><div id="kaufen" class="feld" role="tabpanel" aria-labelledby="r-kaufen"><div class="block" style="margin-top:16px"><h3>Kaufliste für Cardmarket</h3>
 <p>Liste kopieren, auf Cardmarket unter „Wants“ eine neue Liste anlegen und einfügen.</p>
-<p class="summe">Zusammen <b>71,77 €</b> <span class="leise klein">Cardmarket-Durchschnitt vom 04.12.2026</span></p>
+<p class="summe">Zusammen <b>71,77 €</b> <span class="leise klein">Cardmarket-Durchschnitt vom 05.12.2026</span></p>
 <textarea id="wants" readonly>1 Killian, Decisive Mentor
 1 Scriv, the Obligator
 1 Eiganjo Dynastorian
@@ -221,6 +221,14 @@ w.querySelectorAll('.alle-knopf').forEach(function(k){k.addEventListener('click'
   k.closest('.tafel').classList.add('zeige-alle')})});
 w.querySelectorAll('.tafel').forEach(function(t){var an=[],sa=t.querySelector('.stufenansicht'),ro=t.querySelector('.rolle'),
   ak=t.querySelector('.alle-knopf');
+  var so=t.querySelector('.rl-sort'),kb=t.querySelector('.rl-ki'),tb=t.querySelector('tbody');
+  if(so&&tb)so.addEventListener('change',function(){var f=so.value,L=[].slice.call(tb.children);
+    L.sort(function(a,b){var ra=+a.dataset.r,rb=+b.dataset.r;if(f==='r')return ra-rb;
+      if(f==='p'){var x=a.dataset.p,y=b.dataset.p;if(!x&&!y)return ra-rb;if(!x)return 1;if(!y)return -1;return (x-y)||ra-rb}
+      return (b.dataset[f]-a.dataset[f])||ra-rb});
+    L.forEach(function(z){tb.appendChild(z)});if(f!=='r')t.classList.add('zeige-alle')});
+  if(kb)kb.addEventListener('click',function(){var an_=kb.getAttribute('aria-pressed')!=='true';kb.setAttribute('aria-pressed',an_?'true':'false');
+    if(an_)t.classList.add('zeige-alle');t.querySelectorAll('tr[data-ki]').forEach(function(z){z.classList.toggle('ki-aus',an_&&z.dataset.ki==='1')})});
   t.querySelectorAll('[data-ansicht]').forEach(function(b){b.addEventListener('click',function(){var s=b.dataset.ansicht==='stufen';
     if(sa)sa.hidden=!s;if(ro)ro.hidden=s;if(ak)ak.hidden=s;
     t.querySelectorAll('[data-ansicht]').forEach(function(x){x.setAttribute('aria-pressed',x===b?'true':'false')})})});
