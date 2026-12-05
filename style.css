@@ -107,6 +107,9 @@ text-decoration:none;aspect-ratio:4/3;isolation:isolate}
 .alle-knopf{display:block;width:100%;background:var(--hauch);border:0;border-top:1px solid var(--linie);padding:12px;
 font:inherit;font-weight:700;color:var(--blau);cursor:pointer}.alle-knopf:hover{background:var(--blau-hell)}
 .zeige-alle .alle-knopf{display:none}
+.ws-zeit{margin:10px 0 0;padding-left:18px;line-height:1.6}
+.vg-warn{margin:10px 0 0;padding:8px 12px;border-radius:8px;background:var(--hauch);font-size:.9rem}
+.vg-tab tr.vg-text td{font-size:.86rem;line-height:1.35}
 .mo-frage{margin:16px 0 0;font-weight:600;color:var(--schiefer)}
 .mo-zeit{display:inline-flex;border:1px solid var(--linie);border-radius:999px;padding:3px;background:var(--papier);margin:8px 0 4px;max-width:100%}
 .mo-zeit a,.mo-zeit button{font:inherit;font-weight:600;text-decoration:none;border:0;background:none;cursor:pointer;border-radius:999px;padding:9px 16px;min-height:40px;color:var(--schiefer);display:inline-flex;align-items:center;white-space:nowrap}
@@ -576,6 +579,11 @@ background:var(--linie);border:1px solid var(--linie);border-radius:var(--rund-k
 .zahlen-raster dd{margin:2px 0 0;font:720 1.3rem/1.2 var(--kopf);font-variant-numeric:tabular-nums}
 .zahlen-raster dd small{display:block;font:400 .8rem/1.4 var(--text);color:var(--schiefer);margin-top:3px}
 ul.einfluss{margin:6px 0 0;padding-left:18px;display:grid;gap:4px}
+.fk-raster{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:14px}
+.fk-raster article{background:var(--papier);border:1px solid var(--linie);border-radius:12px;padding:14px 16px}
+.fk-raster h3{margin:0 0 8px;font-size:1rem}.fk-raster ol{margin:0;padding-left:20px;display:grid;gap:6px}
+.fk-raster b.gut{color:var(--gut)}.fk-raster b.warn{color:var(--warn)}.fk-klasse{scroll-margin-top:70px}
+ul.einfluss span.gut{color:var(--gut);font-weight:600}ul.einfluss span.warn{color:var(--warn);font-weight:600}
 ul.einfluss a.k,.block ul a.k{color:var(--tinte);text-decoration:none;border-bottom:1px dotted color-mix(in srgb,var(--schiefer) 55%,transparent)}
 @media (max-width:760px){.zahlen-raster{grid-template-columns:repeat(2,1fr)}}
 .donut{display:block;flex:none}.donut .d-mitte{font:760 26px/1 var(--kopf);fill:var(--tinte)}
