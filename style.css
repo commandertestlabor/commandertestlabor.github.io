@@ -121,7 +121,8 @@ font:inherit;font-weight:700;color:var(--blau);cursor:pointer}.alle-knopf:hover{
 .mo-leer{text-align:center;padding:34px 18px;border:1px dashed var(--linie);border-radius:14px;background:var(--papier)}
 .mo-leer h2{margin:0 0 6px;font-size:1.2rem}
 .mo-start{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin:0 0 14px}
-@media(max-width:380px){.mo-zeit a,.mo-zeit button{padding:8px 11px;font-size:.88rem}}
+.rl-kopf .mo-start{margin:16px 0 4px}.rl-kopf .mo-start>span{font-weight:600;color:var(--schiefer)}
+@media(max-width:380px){.mo-zeit a,.mo-zeit button{padding:8px 10px;font-size:.86rem}}@media(max-width:340px){.mo-zeit a,.mo-zeit button{padding:8px 8px;font-size:.82rem}}
 .fragen{display:grid;gap:10px;margin-top:14px;max-width:880px}
 .fragen details{background:var(--papier);border:1px solid var(--linie);border-radius:var(--rund);padding:0 18px}
 .fragen summary{list-style:none;cursor:pointer;padding:15px 0;font-family:var(--kopf);font-weight:650;font-size:1.05rem;
