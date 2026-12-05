@@ -10,7 +10,7 @@
 <link rel="canonical" href="https://commandertestlabor.com/en/ki-karten.html"><meta name="theme-color" content="#2a5ca6">
 <link rel="alternate" hreflang="en" href="https://commandertestlabor.com/en/ki-karten.html"><link rel="alternate" hreflang="de" href="https://commandertestlabor.com/ki-karten.html">
 <link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2064%2064%22%3E%3Ccircle%20cx%3D%2232%22%20cy%3D%2212%22%20r%3D%229%22%20fill%3D%22%23f4edcf%22%20stroke%3D%22%23c9bd8c%22%20stroke-width%3D%222%22/%3E%3Ccircle%20cx%3D%2252%22%20cy%3D%2227%22%20r%3D%229%22%20fill%3D%22%233e7cc0%22/%3E%3Ccircle%20cx%3D%2244%22%20cy%3D%2251%22%20r%3D%229%22%20fill%3D%22%233b3640%22/%3E%3Ccircle%20cx%3D%2220%22%20cy%3D%2251%22%20r%3D%229%22%20fill%3D%22%23cf4b2c%22/%3E%3Ccircle%20cx%3D%2212%22%20cy%3D%2227%22%20r%3D%229%22%20fill%3D%22%233c8c55%22/%3E%3C/svg%3E"><link rel="alternate" type="application/rss+xml" title="CommanderTestLabor" href="feed.xml">
-<link rel="stylesheet" href="../style.css?v=b833dba9"><script data-goatcounter="https://commandertestlabor.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script></head>
+<link rel="stylesheet" href="../style.css?v=51cbcce9"><script data-goatcounter="https://commandertestlabor.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script></head>
 <body>
 <header class="leiste"><div class="rahmen">
 <a class="marke" href="index.html"><span class="pips" title="Color identity: White, Blue, Black, Red, Green" aria-label="Color identity: White, Blue, Black, Red, Green"><i class="pip mw"></i><i class="pip mu"></i><i class="pip mb"></i><i class="pip mr"></i><i class="pip mg"></i></span>CommanderTestLabor</a>
@@ -30,6 +30,7 @@
 <div class="rahmen">
 <section class="hero"><h1>Cards the AI struggles with</h1>
 <p class="lead">Forge marks cards its AI can't handle. Cards the AI can't play at all are replaced by similar cards in tournaments and stay on the shopping list. Cards it plays only partially well stay in the deck but tend to be underrated in testing.</p>
+<div class="ki-umgang"><div><b>Replaced in testing</b><span>The AI can't play <em>268</em> cards from our decks. In testing a similar card plays instead – otherwise the deck would be stuck with a dead card.</span></div><div><b>Re-checked by us</b><span>Forge's flags aren't always right. At night we test cards ourselves – 80 games with and without the card. <em>17</em> checked so far, <em>3</em> of them playable after all.</span></div><div><b>Forge improved</b><span>Where we found the cause in Forge, we fix the AI rules ourselves – <em>2</em> cards so far, more are being tested.</span></div></div><p class="ki-melden">Know a card Forge plays wrong? <a href="https://docs.google.com/forms/d/e/1FAIpQLScfNlp5ccRv3IsyGGIvb_zYK-vTi_3KwiPevE5QHU05oIlrFQ/viewform" target="_blank" rel="noopener">Let us know</a> – we’ll add it to our nightly check.</p>
 <nav class="rl-klassen" aria-label="Card pages"><a href="karten.html">All cards</a><a href="ki-karten.html" aria-current="page">Cards the AI struggles with</a></nav>
 <input class="suche ki-suche" style="max-width:420px;width:100%;margin-top:10px" type="search" placeholder="Search card" aria-label="Search card" data-filter=".namen div, .ki-deck tbody tr" data-oeffnen="details.ki-alle" oninput="document.querySelectorAll('.kx-tafel').forEach(t=>t.classList.add('alle'))">
 </section>
@@ -39,7 +40,7 @@
 <details class="block ki-alle" style="margin-top:16px"><summary>The AI can't play (2,473)</summary><div data-ki-teil="schwach" class="leise klein">Loading …</div></details>
 <details class="block ki-alle" style="margin-top:16px"><summary>The AI plays only partially well (2,125)</summary><div data-ki-teil="mittel" class="leise klein">Loading …</div></details>
 </div>
-<script>(function(){var g=null;function laden(){if(g)return g;g=fetch('ki-karten-daten.json?v=4974e4c285').then(function(r){return r.json()}).then(function(d){
+<script>(function(){var g=null;function laden(){if(g)return g;g=fetch('ki-karten-daten.json?v=52f881b61f').then(function(r){return r.json()}).then(function(d){
 document.querySelectorAll('[data-ki-teil]').forEach(function(x){x.outerHTML=d[x.dataset.kiTeil]||''});
 var s=document.querySelector('input.ki-suche');if(s&&s.value)s.dispatchEvent(new Event('input'))}).catch(function(){g=null});return g}
 document.querySelectorAll('details.ki-alle').forEach(function(x){x.addEventListener('toggle',function(){if(x.open)laden()})});
