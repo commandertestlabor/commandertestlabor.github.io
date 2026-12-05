@@ -10,7 +10,7 @@
 <link rel="canonical" href="https://commandertestlabor.com/karte/hedge-shredder.html"><meta name="theme-color" content="#2a5ca6">
 <link rel="alternate" hreflang="de" href="https://commandertestlabor.com/karte/hedge-shredder.html"><link rel="alternate" hreflang="en" href="https://commandertestlabor.com/en/karte/hedge-shredder.html">
 <link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2064%2064%22%3E%3Ccircle%20cx%3D%2232%22%20cy%3D%2212%22%20r%3D%229%22%20fill%3D%22%23f4edcf%22%20stroke%3D%22%23c9bd8c%22%20stroke-width%3D%222%22/%3E%3Ccircle%20cx%3D%2252%22%20cy%3D%2227%22%20r%3D%229%22%20fill%3D%22%233e7cc0%22/%3E%3Ccircle%20cx%3D%2244%22%20cy%3D%2251%22%20r%3D%229%22%20fill%3D%22%233b3640%22/%3E%3Ccircle%20cx%3D%2220%22%20cy%3D%2251%22%20r%3D%229%22%20fill%3D%22%23cf4b2c%22/%3E%3Ccircle%20cx%3D%2212%22%20cy%3D%2227%22%20r%3D%229%22%20fill%3D%22%233c8c55%22/%3E%3C/svg%3E"><link rel="alternate" type="application/rss+xml" title="CommanderTestLabor" href="../feed.xml">
-<link rel="stylesheet" href="../style.css?v=51cbcce9"><script data-goatcounter="https://commandertestlabor.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script></head>
+<link rel="stylesheet" href="../style.css?v=a943e59a"><script data-goatcounter="https://commandertestlabor.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script></head>
 <body>
 <header class="leiste"><div class="rahmen">
 <a class="marke" href="../index.html"><span class="pips" title="Farbidentität: Weiß, Blau, Schwarz, Rot, Grün" aria-label="Farbidentität: Weiß, Blau, Schwarz, Rot, Grün"><i class="pip mw"></i><i class="pip mu"></i><i class="pip mb"></i><i class="pip mr"></i><i class="pip mg"></i></span>CommanderTestLabor</a>
@@ -214,7 +214,7 @@ function zeige(){var q=norm(inp.value.trim());akt=-1;if(!D){vs.hidden=true;retur
   if(x.t==='c'&&!farbOk(x))return;var i=x.nn.indexOf(q),r=i===0?0:i>0?1:2;
   if(r===2&&!w.every(function(t){return x.nn.indexOf(t)>=0||x.s.indexOf(' '+t)>=0}))return;(x.t==='c'?C:K).push([r,x])});
  function s(a,b){return a[0]-b[0]||rang(a[1])-rang(b[1])||(a[1].n<b[1].n?-1:1)}C.sort(s);K.sort(s);var nC=C.length,nN=C.filter(function(e){return e[0]<2}).length;C=C.filter(function(e,i){return e[0]<2?i<6:true}).slice(0,Math.min(nN,6)+15);K=K.slice(0,5);
- var h=F.length?farbLeiste():'';if(S.length)h+='<div class="ks-stile">'+S.map(function(x){return '<button type="button" data-st="'+esc(x.l)+'">'+esc(x.n)+' →</button>'}).join('')+'</div>';
+ var h=F.length?farbLeiste():'';if(S.length)h+='<div class="ks-stile">'+S.map(function(x){return '<button type="button" data-st="'+esc(x.l)+'">'+esc(x.n)+'</button>'}).join('')+'</div>';
  if(C.length)h+='<h4>'+k.dataset.tc+(nC>C.length?' ('+C.length+' / '+nC+')':'')+'</h4>'+C.map(function(e){return link(e[1])}).join('');
  if(K.length)h+='<h4>'+k.dataset.tk+'</h4>'+K.map(function(e){return link(e[1])}).join('');
  vs.innerHTML=h||'<h4>'+k.dataset.leer+'</h4>';vs.hidden=false}
