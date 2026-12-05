@@ -10,7 +10,7 @@
 <link rel="canonical" href="https://commandertestlabor.com/en/karte/razorkin-needlehead.html"><meta name="theme-color" content="#2a5ca6">
 <link rel="alternate" hreflang="en" href="https://commandertestlabor.com/en/karte/razorkin-needlehead.html"><link rel="alternate" hreflang="de" href="https://commandertestlabor.com/karte/razorkin-needlehead.html">
 <link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2064%2064%22%3E%3Ccircle%20cx%3D%2232%22%20cy%3D%2212%22%20r%3D%229%22%20fill%3D%22%23f4edcf%22%20stroke%3D%22%23c9bd8c%22%20stroke-width%3D%222%22/%3E%3Ccircle%20cx%3D%2252%22%20cy%3D%2227%22%20r%3D%229%22%20fill%3D%22%233e7cc0%22/%3E%3Ccircle%20cx%3D%2244%22%20cy%3D%2251%22%20r%3D%229%22%20fill%3D%22%233b3640%22/%3E%3Ccircle%20cx%3D%2220%22%20cy%3D%2251%22%20r%3D%229%22%20fill%3D%22%23cf4b2c%22/%3E%3Ccircle%20cx%3D%2212%22%20cy%3D%2227%22%20r%3D%229%22%20fill%3D%22%233c8c55%22/%3E%3C/svg%3E"><link rel="alternate" type="application/rss+xml" title="CommanderTestLabor" href="../feed.xml">
-<link rel="stylesheet" href="../../style.css?v=9b16a33c"><script data-goatcounter="https://commandertestlabor.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script></head>
+<link rel="stylesheet" href="../../style.css?v=692daaa9"><script data-goatcounter="https://commandertestlabor.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script></head>
 <body>
 <header class="leiste"><div class="rahmen">
 <a class="marke" href="../index.html"><span class="pips" title="Color identity: White, Blue, Black, Red, Green" aria-label="Color identity: White, Blue, Black, Red, Green"><i class="pip mw"></i><i class="pip mu"></i><i class="pip mb"></i><i class="pip mr"></i><i class="pip mg"></i></span>CommanderTestLabor</a>
@@ -108,6 +108,13 @@ w.querySelectorAll('input[data-filter]').forEach(function(f){
       z.style.display=z.textContent.toLowerCase().indexOf(q)>=0?'':'none'})})});
 w.querySelectorAll('.alle-knopf').forEach(function(k){k.addEventListener('click',function(){
   k.closest('.tafel').classList.add('zeige-alle')})});
+w.querySelectorAll('.st-zeit').forEach(function(n){var b=[].slice.call(n.querySelectorAll('button')),box=n.closest('section');
+  function zeig(z,merk){b.forEach(function(x){x.setAttribute('aria-pressed',x.dataset.zeit===z?'true':'false')});
+    box.querySelectorAll('[data-zeitraum]').forEach(function(d){d.hidden=d.dataset.zeitraum!==z});
+    if(merk){try{localStorage.setItem('ctl-zeit',z)}catch(e){}}}
+  b.forEach(function(x){x.addEventListener('click',function(){zeig(x.dataset.zeit,true)})});
+  var g='2j';try{g=localStorage.getItem('ctl-zeit')||'2j'}catch(e){}
+  if(g!=='2j'&&box.querySelector('[data-zeitraum="'+g+'"]'))zeig(g,false)});
 w.querySelectorAll('.tafel').forEach(function(t){var an=[],sa=t.querySelector('.stufenansicht'),ro=t.querySelector('.rolle'),
   ak=t.querySelector('.alle-knopf');
   var so=t.querySelector('.rl-sort'),kb=t.querySelector('.rl-ki'),tb=t.querySelector('tbody');

@@ -107,6 +107,18 @@ text-decoration:none;aspect-ratio:4/3;isolation:isolate}
 .alle-knopf{display:block;width:100%;background:var(--hauch);border:0;border-top:1px solid var(--linie);padding:12px;
 font:inherit;font-weight:700;color:var(--blau);cursor:pointer}.alle-knopf:hover{background:var(--blau-hell)}
 .zeige-alle .alle-knopf{display:none}
+.mo-frage{margin:16px 0 0;font-weight:600;color:var(--schiefer)}
+.mo-zeit{display:inline-flex;border:1px solid var(--linie);border-radius:999px;padding:3px;background:var(--papier);margin:8px 0 4px;max-width:100%}
+.mo-zeit a,.mo-zeit button{font:inherit;font-weight:600;text-decoration:none;border:0;background:none;cursor:pointer;border-radius:999px;padding:9px 16px;min-height:40px;color:var(--schiefer);display:inline-flex;align-items:center;white-space:nowrap}
+.mo-zeit a[aria-current],.mo-zeit button[aria-pressed=true]{background:var(--tinte);color:var(--papier)}
+.mo-info{border-left:4px solid var(--gold,#b08a2e);background:var(--papier);border-radius:10px;padding:12px 16px;margin:0 0 16px;line-height:1.5}
+.mo-info b{display:block;margin-bottom:2px}
+.mo-2j{font-variant-numeric:tabular-nums;color:var(--schiefer)}
+.mo-neu{display:inline-block;font-size:.75em;font-weight:700;padding:2px 8px;border-radius:999px;background:var(--hauch);color:var(--tinte)}
+.mo-leer{text-align:center;padding:34px 18px;border:1px dashed var(--linie);border-radius:14px;background:var(--papier)}
+.mo-leer h2{margin:0 0 6px;font-size:1.2rem}
+.mo-start{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin:0 0 14px}
+@media(max-width:380px){.mo-zeit a,.mo-zeit button{padding:8px 11px;font-size:.88rem}}
 .fragen{display:grid;gap:10px;margin-top:14px;max-width:880px}
 .fragen details{background:var(--papier);border:1px solid var(--linie);border-radius:var(--rund);padding:0 18px}
 .fragen summary{list-style:none;cursor:pointer;padding:15px 0;font-family:var(--kopf);font-weight:650;font-size:1.05rem;
