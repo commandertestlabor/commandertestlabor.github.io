@@ -40,7 +40,7 @@
 <details class="block ki-alle" style="margin-top:16px"><summary>Kann die KI nicht spielen (2.469)</summary><div data-ki-teil="schwach" class="leise klein">Wird geladen …</div></details>
 <details class="block ki-alle" style="margin-top:16px"><summary>Spielt die KI nur eingeschränkt gut (2.125)</summary><div data-ki-teil="mittel" class="leise klein">Wird geladen …</div></details>
 </div>
-<script>(function(){var g=null;function laden(){if(g)return g;g=fetch('ki-karten-daten.json?v=b3ec4e90d8').then(function(r){return r.json()}).then(function(d){
+<script>(function(){var g=null;function laden(){if(g)return g;g=fetch('ki-karten-daten.json?v=ef0d1e45fc').then(function(r){return r.json()}).then(function(d){
 document.querySelectorAll('[data-ki-teil]').forEach(function(x){x.outerHTML=d[x.dataset.kiTeil]||''});
 var s=document.querySelector('input.ki-suche');if(s&&s.value)s.dispatchEvent(new Event('input'))}).catch(function(){g=null});return g}
 document.querySelectorAll('details.ki-alle').forEach(function(x){x.addEventListener('toggle',function(){if(x.open)laden()})});
