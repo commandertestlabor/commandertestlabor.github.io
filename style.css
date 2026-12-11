@@ -334,6 +334,12 @@ border-radius:999px;border:1px solid var(--linie);background:none;color:var(--ti
 .mb-form{display:flex;flex-wrap:wrap;gap:8px;align-items:center}.mb-form input{min-width:0;flex:1 1 220px;padding:10px 12px;border:1px solid var(--linie);border-radius:var(--rund-klein);background:var(--hauch);color:var(--tinte);font:inherit}
 .mb-vorteile{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:16px;margin:22px 0 6px}.mb-vorteile h3{margin:0 0 4px;font-size:1.1rem}.mb-vorteile p{margin:0}
 .mb-weiter{font-size:1.1rem;font-weight:700}.mb-geraet{margin-top:22px}.mb-abmelden{background:none;border:0;padding:0;color:var(--blau);text-decoration:underline;cursor:pointer;font:inherit}
+.erg-krumen{display:flex;flex-wrap:wrap;gap:6px 10px;align-items:center;margin:0 0 12px;color:var(--schiefer);font-size:.95rem}.erg-privat{margin-left:auto;font-size:.88rem}
+.erg-weiter{display:flex;flex-wrap:wrap;gap:12px 20px;align-items:center;margin-top:28px;padding:18px 20px;border:1px solid var(--gold,var(--blau));border-radius:var(--rund)}.erg-weiter .knopf{margin:0}
+.rd-fair{margin-bottom:16px}.rd-fair-z{display:grid;grid-template-columns:minmax(80px,160px) minmax(0,1fr) 52px;gap:12px;align-items:center;margin:8px 0}
+.rd-fair-b{position:relative;height:12px;border-radius:99px;background:var(--hauch);box-shadow:inset 0 0 0 1px var(--linie)}.rd-fair-b i{position:absolute;left:0;top:0;bottom:0;border-radius:99px;background:var(--gold,var(--blau))}.rd-fair-b i.aus{background:var(--warn)}
+.rd-fair-b::after{content:"";position:absolute;left:50%;top:-5px;bottom:-5px;border-left:2px dashed var(--tinte)}.rd-fair-z b{text-align:right}
+.ko-z{background:color-mix(in srgb,var(--gold,var(--blau)) calc(var(--ko,0)*55%),transparent)}
 .mb-form .knopf{margin:0}.mb-form .es-hilfe{flex-basis:100%;color:var(--warn)}.nur-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
 .mb-kopf h1{margin:0 0 4px}.mb-kopf p{margin:0}
 .mb-hinweis{margin:14px 0 22px;padding:10px 14px;border-left:3px solid var(--gold,var(--blau));background:var(--papier);border-radius:0 var(--rund-klein) var(--rund-klein) 0;color:var(--schiefer);font-size:.92rem;max-width:80ch}
