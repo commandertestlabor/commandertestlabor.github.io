@@ -930,6 +930,29 @@ details.rl-bew-box .rl-bewegung{margin:10px 0 0}details.rl-bew-box .rl-bewegung>
 @media (max-width:860px){.mt-schritte{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
 @media (max-width:480px){.mt-schritte{grid-template-columns:minmax(0,1fr)}}
 .st-unten{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:14px}
+.st5-hero{padding-bottom:8px}.st5{margin-top:6px}
+.st5-zeit{display:inline-flex;border:1px solid var(--gold-dunkel);border-radius:4px;overflow:hidden;margin:0 0 14px}
+.st5-zeit button{background:none;border:0;color:var(--schiefer);font:inherit;font-weight:700;padding:10px 18px;min-height:44px;cursor:pointer}
+.st5-zeit button[aria-pressed=true]{background:var(--gold);color:var(--tisch)}
+.st5-budget{display:flex;flex-wrap:wrap;gap:8px}.st5-budget[hidden]{display:none}
+.st5-budget button{background:var(--papier);color:var(--tinte);border:1px solid var(--linie);border-radius:4px;font:inherit;font-weight:700;padding:9px 16px;min-height:44px;cursor:pointer}
+.st5-budget button[aria-pressed=true]{background:var(--gold);border-color:var(--gold);color:var(--tisch)}
+.st5-zeit button:focus-visible,.st5-budget button:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+.st5-tafel{border:1px solid var(--gold-dunkel);border-radius:6px;background:var(--papier);padding:22px 24px 18px;margin-top:22px}.st5-tafel[hidden]{display:none}
+.st5-kopf{display:flex;justify-content:space-between;align-items:baseline;gap:12px;flex-wrap:wrap;margin-bottom:14px}.st5-kopf h2{margin:0}
+.st5-zeile{display:grid;grid-template-columns:44px 72px minmax(0,1fr) 64px 84px 120px 96px 96px;gap:16px;align-items:center;padding:10px 8px;border-bottom:1px solid var(--hauch);color:var(--tinte);text-decoration:none}
+a.st5-zeile:hover{background:var(--hauch)}.st5-k{color:var(--schiefer);font-size:13px;padding:0 8px 8px;border-bottom:1px solid var(--linie)}
+.st5-rang{font-family:var(--kopf);font-weight:800;font-size:26px;color:var(--gold);text-align:center}
+.st5-zeile img,.st5-ohne{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:3px;border:1px solid var(--linie);background:var(--hauch)}
+.st5-name{min-width:0}.st5-name b{display:block;font-size:18px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.st5-name small{display:block;color:var(--schiefer);font-size:14px}
+.st5-r{text-align:right;font-variant-numeric:tabular-nums}.st5-m{text-align:center}.st5-elo{font-weight:700}.st5-q{color:var(--gut)}
+.st5-name .st5-mobil{display:none}
+.st5-fuss{display:flex;gap:12px 20px;flex-wrap:wrap;align-items:center;margin-top:16px;font-weight:700}.st5-fuss .leise{margin-left:auto;font-weight:400}
+.st5-grund{margin:18px 0 6px}.st5-schritte{margin:0 0 10px;padding-left:22px;display:grid;gap:6px}
+.st-mitmachen{display:flex;flex-wrap:wrap;gap:12px 36px;align-items:center;margin:28px 0 8px;padding:18px 0;border-top:1px solid var(--linie);border-bottom:1px solid var(--linie);font-weight:700}
+.st-mitmachen h2{margin:0;font-size:1.25rem}.st-mitmachen>span{display:inline-flex;gap:10px;align-items:center;flex-wrap:wrap}
+@media (max-width:760px){.st5-zeile{grid-template-columns:32px 56px minmax(0,1fr) 72px;gap:12px}.st5-aus{display:none}
+.st5-name .st5-mobil{display:block}.st5-name b{white-space:normal}.st5-tafel{padding:16px 14px}.st5-fuss .leise{margin-left:0}}
 .st-neu,.st-methode{background:var(--papier);border:1px solid var(--linie);border-radius:var(--rund);padding:16px 20px;display:flex;flex-direction:column}
 .st-neu h2,.st-methode h2{margin:0 0 10px;font-size:1.15rem}
 .st-neu ul{list-style:none;margin:0 0 10px;padding:0;display:grid;gap:8px}.st-neu li{line-height:1.4}
