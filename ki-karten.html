@@ -42,7 +42,7 @@ var h=document.querySelector('.leiste'),k=h&&h.querySelector('.menue-knopf');if(
 <details class="block ki-alle" style="margin-top:16px"><summary>Kann die KI nicht spielen (2.419)</summary><div data-ki-teil="schwach" class="leise klein">Wird geladen …</div></details>
 <details class="block ki-alle" style="margin-top:16px"><summary>Spielt die KI nur eingeschränkt gut (2.126)</summary><div data-ki-teil="mittel" class="leise klein">Wird geladen …</div></details>
 </div>
-<script>(function(){var g=null;function laden(){if(g)return g;g=fetch('ki-karten-daten.json?v=d76d742a9d').then(function(r){return r.json()}).then(function(d){
+<script>(function(){var g=null;function laden(){if(g)return g;g=fetch('ki-karten-daten.json?v=d5fb46739f').then(function(r){return r.json()}).then(function(d){
 document.querySelectorAll('[data-ki-teil]').forEach(function(x){x.outerHTML=d[x.dataset.kiTeil]||''});
 var s=document.querySelector('input.ki-suche');if(s&&s.value)s.dispatchEvent(new Event('input'))}).catch(function(){g=null});return g}
 document.querySelectorAll('details.ki-alle').forEach(function(x){x.addEventListener('toggle',function(){if(x.open)laden()})});
