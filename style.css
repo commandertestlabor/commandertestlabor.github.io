@@ -340,6 +340,7 @@ border-radius:999px;border:1px solid var(--linie);background:none;color:var(--ti
 .rd-fair-b{position:relative;height:12px;border-radius:99px;background:var(--hauch);box-shadow:inset 0 0 0 1px var(--linie)}.rd-fair-b i{position:absolute;left:0;top:0;bottom:0;border-radius:99px;background:var(--gold,var(--blau))}.rd-fair-b i.aus{background:var(--warn)}
 .rd-fair-b::after{content:"";position:absolute;left:50%;top:-5px;bottom:-5px;border-left:2px dashed var(--tinte)}.rd-fair-z b{text-align:right}
 .ko-z{background:color-mix(in srgb,var(--gold,var(--blau)) calc(var(--ko,0)*55%),transparent)}
+.vh-zeile{margin:10px 0 0;padding:10px 14px;border-left:3px solid var(--gold,var(--blau));background:var(--hauch);border-radius:0 var(--rund-klein) var(--rund-klein) 0}
 .mb-form .knopf{margin:0}.mb-form .es-hilfe{flex-basis:100%;color:var(--warn)}.nur-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
 .mb-kopf h1{margin:0 0 4px}.mb-kopf p{margin:0}
 .mb-hinweis{margin:14px 0 22px;padding:10px 14px;border-left:3px solid var(--gold,var(--blau));background:var(--papier);border-radius:0 var(--rund-klein) var(--rund-klein) 0;color:var(--schiefer);font-size:.92rem;max-width:80ch}
