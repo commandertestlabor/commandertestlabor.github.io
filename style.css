@@ -606,6 +606,10 @@ border-radius:var(--rund);margin-top:-26px;position:relative;z-index:2;overflow:
 .zeichen{display:flex;gap:14px;flex-wrap:wrap;padding:14px 18px;border-bottom:1px solid var(--linie);font-size:.86rem;color:var(--schiefer)}
 #vorschau{position:fixed;width:244px;border-radius:12px;pointer-events:none;z-index:50;display:none;
 box-shadow:0 14px 40px rgba(0,0,0,.4)}
+.rd-leiste{display:flex;flex-wrap:wrap;gap:8px 16px;align-items:center;padding-top:14px;padding-bottom:14px}
+.rd-leiste .rl-klassen{margin:0}.rd-zurueck{font-weight:600;white-space:nowrap}
+.rd-voll{margin:0 0 14px}
+@media(max-width:600px){#gegner .rolle th,#gegner .rolle td{padding-left:6px;padding-right:6px;font-size:.9rem;white-space:normal}#gegner .rolle table{min-width:0}}
 .mt-leiste{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between;margin:12px 0}
 .mt-leiste .kt-suche{flex:1 1 220px;max-width:340px}.mt-schnell{display:flex;gap:6px;flex-wrap:wrap}
 .mt-schnell button{font:inherit;font-size:.9rem;font-weight:600;padding:7px 14px;border-radius:999px;border:1px solid var(--linie);background:var(--papier);color:var(--tinte);cursor:pointer}
