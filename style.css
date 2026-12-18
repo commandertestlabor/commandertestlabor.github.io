@@ -606,6 +606,19 @@ border-radius:var(--rund);margin-top:-26px;position:relative;z-index:2;overflow:
 .zeichen{display:flex;gap:14px;flex-wrap:wrap;padding:14px 18px;border-bottom:1px solid var(--linie);font-size:.86rem;color:var(--schiefer)}
 #vorschau{position:fixed;width:244px;border-radius:12px;pointer-events:none;z-index:50;display:none;
 box-shadow:0 14px 40px rgba(0,0,0,.4)}
+.mt-leiste{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between;margin:12px 0}
+.mt-leiste .kt-suche{flex:1 1 220px;max-width:340px}.mt-schnell{display:flex;gap:6px;flex-wrap:wrap}
+.mt-schnell button{font:inherit;font-size:.9rem;font-weight:600;padding:7px 14px;border-radius:999px;border:1px solid var(--linie);background:var(--papier);color:var(--tinte);cursor:pointer}
+.mt-schnell [aria-pressed=true]{border-color:var(--gold);color:var(--gold)}
+.mt-info{margin:14px 0 0}.mt-tab th button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:pointer}
+.mt-tab a.k{font-weight:600}.mt-e{min-width:120px}.mt-e b{display:block}.mt-plus{color:var(--gut)}.mt-minus{color:#e8664f}
+.mt-balken{display:flex;height:5px;background:var(--linie);border-radius:3px;overflow:hidden;margin-top:4px}
+.mt-balken u{display:block;height:100%;background:currentColor}.mt-balken.mt-minus{justify-content:flex-end}
+.mt-box h3{margin:0 0 10px}.mt-bz{display:grid;grid-template-columns:minmax(0,11rem) 1fr 4.2rem;gap:10px;align-items:center;margin:7px 0}
+.mt-bz i{height:9px;background:var(--linie);border-radius:5px;overflow:hidden}.mt-bz u{display:block;height:100%;background:var(--gold)}
+.mt-bz b{text-align:right}
+.mt-tab .nur-handy{display:none}
+@media(max-width:600px){.mt-bz{grid-template-columns:7.5rem 1fr 3.6rem;font-size:.9rem}.mt-e{min-width:90px}.mt-tab .nur-pc{display:none}.mt-tab .nur-handy{display:block}}
 .raster{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,440px),1fr));gap:16px;margin-top:16px}
 .saeulen{display:flex;align-items:flex-end;gap:8px;height:210px;padding-top:24px}
 .saeule{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;height:100%}
