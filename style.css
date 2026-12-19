@@ -174,6 +174,8 @@ nav a[aria-current="page"]{color:var(--blau)}
 .mx-meta span{font-size:.78rem;padding:3px 9px;border-radius:99px;background:var(--hauch);color:var(--schiefer)}
 .mx-aktion{margin-top:auto;display:flex;flex-direction:column;align-items:flex-start;gap:10px}
 .mx-aktion .knopf{align-self:stretch;text-align:center;margin:0}.mx-aktion a.leise{font-size:.9rem}
+.mx-video{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:28px;align-items:center;margin-top:36px;padding:20px;border:1px solid var(--linie);border-radius:6px;background:var(--papier)}.mx-video video{width:100%;aspect-ratio:16/9;display:block;border-radius:4px;background:#000}.mx-video h2{margin:0 0 10px}.mx-video p{margin:0 0 14px}.mx-video-links{display:flex;flex-wrap:wrap;gap:10px}
+@media (max-width:760px){.mx-video{grid-template-columns:1fr;gap:16px;padding:14px}}
 .mx-ablauf{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));margin-top:36px;border:1px solid var(--linie);border-radius:var(--rund);background:var(--papier);overflow:hidden}
 .mx-ablauf div{padding:16px 20px;border-left:1px solid var(--linie)}.mx-ablauf div:first-child{border-left:0}
 .mx-ablauf b{display:block;font-family:var(--kopf);font-size:1.05rem}.mx-ablauf .nr{font-family:var(--kopf);font-weight:760;color:var(--blau);margin-right:6px}
@@ -1045,7 +1047,7 @@ details.rl-bew-box .rl-bewegung{margin:10px 0 0}details.rl-bew-box .rl-bewegung>
 .leiste.offen nav{display:flex;flex-direction:column;overflow:visible;padding:2px 0 10px}.leiste.offen nav a{padding:11px 4px;font-size:1.05rem;border-bottom:1px solid var(--hauch)}}
 /* Felix 19.12.2026: Navigation – „Deck testen“ als Knopf, Handy-Menü gegliedert und in einer Zeile */
 .leiste .cta{background:var(--gold);color:var(--tisch);font-weight:700;padding:8px 14px;border-radius:4px;text-decoration:none;white-space:nowrap}
-.leiste .cta:hover{filter:brightness(1.08)}.leiste .cta[aria-current=page]{outline:2px solid var(--tinte);outline-offset:2px}
+.leiste .cta:hover{filter:brightness(1.08)}.leiste .cta[aria-current=page]{box-shadow:inset 0 -3px 0 rgba(0,0,0,.35)}
 .leiste .cta:focus-visible{outline:2px solid var(--tinte);outline-offset:2px}
 .leiste nav .ng,.leiste nav .nur-m{display:none}
 @media (min-width:761px){.leiste .rahmen{gap:8px 12px}}
