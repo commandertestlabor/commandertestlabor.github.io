@@ -908,6 +908,7 @@ textarea.versteckt{position:absolute;left:-9999px;width:1px;height:1px;opacity:0
 .vg-tab th{text-align:center;font-size:.8rem;color:var(--schiefer);font-weight:600}.vg-tab td{width:42%;font-variant-numeric:tabular-nums}
 .vg-tab td.zahl{text-align:right}.vg-besser{font-weight:700;color:var(--gut)}
 @media (max-width:600px){.vg-kopf{grid-template-columns:1fr 1fr}.vg-mitte{grid-column:1/-1;order:-1;padding-top:0}}
+@media (max-width:420px){.vg-tab{table-layout:fixed}.vg-tab td{width:38%}.vg-tab th{width:24%}.vg-tab td,.vg-tab th{padding:8px 4px;overflow-wrap:break-word}.vg-tab tr.vg-text td{white-space:normal}}
 button.fav{background:rgba(255,255,255,.16);color:#fff;border:1px solid rgba(255,255,255,.35);border-radius:999px;padding:6px 12px;font:600 .85rem var(--text);cursor:pointer;margin-left:8px}
 button.fav[aria-pressed=true]{background:#d9a520;border-color:#d9a520;color:#1c2431}
 .fav-box ul{list-style:none;padding:0;margin:8px 0 0;display:flex;flex-wrap:wrap;gap:8px}
