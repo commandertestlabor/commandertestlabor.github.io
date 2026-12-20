@@ -1200,7 +1200,7 @@ a.st5-zeile:hover{background:var(--hauch)}.st5-k{color:var(--schiefer);font-size
 .hilfe>div p{margin:0 0 6px}.hilfe>div p:last-child{margin:0}
 .tafel>.hilfe{margin:0 16px 10px}
 .kt-titel{display:flex;align-items:center;gap:10px;flex-wrap:wrap}.kt-titel h1{margin:0}
-.kt-werte{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:14px 0 8px;max-width:560px}
+.kt-werte{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:14px 0 8px;max-width:560px}.kt-werte.vier{grid-template-columns:repeat(4,minmax(0,1fr));max-width:740px}@media (max-width:600px){.kt-werte.vier{grid-template-columns:repeat(2,minmax(0,1fr))}}
 .kt-werte>div{background:var(--papier);border:1px solid var(--linie);border-radius:var(--rund-klein);padding:10px 12px}
 .kt-werte b{display:block;font-size:1.45rem;line-height:1.2;font-variant-numeric:tabular-nums}.kt-werte span{font-size:.8rem;color:var(--schiefer)}
 @media (max-width:480px){.kt-werte b{font-size:1.15rem}.sq-bal,.pop-bal{width:48px}}
