@@ -801,6 +801,7 @@ header nav{-webkit-mask-image:linear-gradient(90deg,#000 82%,transparent);mask-i
 /* Felix 27.11.: Startseite am Desktop – Überschrift in 2 Zeilen */
 @media (min-width:900px){.hero.mit-zahlen h1{font-size:clamp(2.1rem,3.1vw,2.75rem);line-height:1.12;max-width:none}}
 @media (max-width:640px){.reiter{-webkit-mask-image:linear-gradient(90deg,#000 85%,transparent);mask-image:linear-gradient(90deg,#000 85%,transparent);padding-right:28px}}
+@media (max-width:640px){.reiter.umbruch{flex-wrap:wrap;overflow:visible;-webkit-mask-image:none;mask-image:none;padding-right:0}}
 .rl-stile{-webkit-mask-image:linear-gradient(90deg,#000 88%,transparent);mask-image:linear-gradient(90deg,#000 88%,transparent);padding-right:36px}
 @media (max-width:400px){#rangliste td.mitte,#rangliste th.mitte{padding-left:2px;padding-right:2px}#rangliste td:nth-child(4),#rangliste th:nth-child(4){padding-left:2px;padding-right:4px}#rangliste td:nth-child(4){font-size:.92rem}
 #rangliste .cmdzelle img,#rangliste .cmdzelle .ohnebild{width:30px;height:30px}#rangliste th{font-size:.74rem}#rangliste .stil-zeile{padding-left:38px}}
