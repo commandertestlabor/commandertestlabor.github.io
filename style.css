@@ -267,7 +267,7 @@ background:linear-gradient(90deg,rgba(17,21,27,.94),rgba(17,21,27,.6) 60%,rgba(1
 .es-stand{margin:0;background:var(--hauch);border-radius:var(--rund-klein);padding:10px 14px;font-size:.92rem}
 .es-feld{display:flex;flex-direction:column;gap:6px;border:0;margin:0;padding:0;min-width:0;position:relative}
 .es-feld>label,.es-feld>legend,.es-deck>legend{font-weight:600}
-.es-feld input[type=text],.es-feld input[type=email],.es-feld textarea{font:inherit;font-size:16px;padding:12px 14px;min-height:48px;box-sizing:border-box;
+.es-feld input[type=text],.es-feld input[type=email],.es-feld textarea,.es-feld select{font:inherit;font-size:16px;padding:12px 14px;min-height:48px;box-sizing:border-box;
 border-radius:var(--rund-klein);border:1px solid var(--linie);background:var(--tisch);color:var(--tinte);width:100%}
 .es-feld textarea{min-height:220px;line-height:1.5;resize:vertical}
 .es-feld.falsch input,.es-feld.falsch textarea,.es-feld.falsch .es-pillen{outline:2px solid var(--warn);outline-offset:1px}
