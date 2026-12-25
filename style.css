@@ -1366,6 +1366,27 @@ input,select,textarea,button{border-radius:0!important;font-family:var(--text)}i
 .leiste .bereich-knopf[aria-current=page]{border-color:var(--gold);color:var(--gold)}
 @media (max-width:760px){.leiste nav .nur-d{display:none}.leiste .bereich-knopf{display:none}}
 
+.zwei-wege{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:18px 0 4px;max-width:640px}
+.weg{display:flex;flex-direction:column;gap:3px;padding:12px 16px;border:1px solid var(--gold-dunkel);border-radius:var(--rund);text-decoration:none;color:var(--tinte);background:var(--papier)}
+.weg b{color:var(--gold)}.weg span{color:var(--schiefer);font-size:.9rem;line-height:1.35}
+.weg:hover,.weg:focus-visible{border-color:var(--gold)}
+.info-i{font-size:.85em;text-decoration:none;color:var(--schiefer);margin-left:2px}
+.info-i:hover,.info-i:focus-visible{color:var(--gold)}
+.steck-leiste{display:none}
+.zl-liste{display:grid;gap:12px;margin-top:18px;max-width:780px}
+.zl-eintrag{padding:14px 18px;background:var(--papier);border:1px solid var(--linie);border-radius:var(--rund);scroll-margin-top:80px}
+.zl-eintrag h2{font-size:1.1rem;margin:0 0 6px}.zl-eintrag p{margin:0;line-height:1.55}
+.zl-eintrag:target{border-color:var(--gold)}
+.vg-form input[type=search]{min-width:240px}
+@media (max-width:640px){
+ .hero-text:has(.zwei-wege) .lead{display:none}
+ .zwei-wege{gap:8px;margin-top:14px}.weg{padding:10px 12px}.weg span{font-size:.82rem}
+ .steck-leiste{display:flex;gap:8px;position:fixed;left:0;right:0;bottom:0;z-index:15;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:var(--papier);border-top:1px solid var(--gold-dunkel)}
+ .steck-leiste .knopf{flex:1;text-align:center;justify-content:center;margin:0}
+ body:has(.steck-leiste){padding-bottom:72px}
+ .vg-form input[type=search]{min-width:0;width:100%}
+}
+
 /* echte Mana-Symbole (Scryfall-SVGs, selbst gehostet) */
 .pip.mw,.pip.mu,.pip.mb,.pip.mr,.pip.mg,.pip.mc{box-shadow:none;background-color:transparent;background-size:contain;
 background-repeat:no-repeat;background-position:center;filter:drop-shadow(0 1px 1px rgba(0,0,0,.25))}
