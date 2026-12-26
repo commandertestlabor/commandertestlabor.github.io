@@ -458,7 +458,10 @@ border-radius:999px;border:1px solid var(--linie);background:none;color:var(--ti
 .sprachhinweis a{color:#fff;font-weight:700;text-decoration:underline}.sprachhinweis button{margin-left:auto;background:none;border:0;color:#fff;font-size:1.3rem;cursor:pointer;line-height:1}
 /* Reiter */
 .reiter{display:flex;gap:4px;margin:18px 0 0;border-bottom:1px solid var(--linie);flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none}
-.reiter::-webkit-scrollbar{display:none}.reiter button{white-space:nowrap;flex:none}
+.reiter::-webkit-scrollbar{display:none}
+.reiter.fest{position:sticky;top:var(--leiste-h,58px);z-index:15;background:var(--tisch);flex-wrap:nowrap;box-shadow:0 0 0 100vmax var(--tisch);clip-path:inset(0 -100vmax)}
+@media (max-width:640px){.reiter.fest{-webkit-mask-image:none;mask-image:none;padding-right:0}}
+.feld[role=tabpanel]{scroll-margin-top:140px}.reiter button{white-space:nowrap;flex:none}
 .reiter button{background:none;border:0;border-bottom:3px solid transparent;padding:10px 14px;font:inherit;font-weight:700;
 color:var(--schiefer);cursor:pointer;margin-bottom:-1px}
 .reiter button[aria-selected=true]{color:var(--tinte);border-bottom-color:var(--blau)}
