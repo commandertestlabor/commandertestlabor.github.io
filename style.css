@@ -379,6 +379,17 @@ border-radius:999px;border:1px solid var(--linie);background:none;color:var(--ti
 .mb-tests{margin-top:28px}.mb-tab{width:100%}.mb-tab td{vertical-align:middle}.mb-aktion{text-align:right;white-space:nowrap}.mb-aktion .knopf{margin:0;padding:6px 12px;font-size:.9rem}
 .mb-tab .nur-mobil{display:none}.mb-h3{margin:22px 0 8px;font-size:1.05rem}.mb-nein{margin:0;padding-left:20px}.mb-nein li{margin:4px 0}
 .mb-knoepfe{display:flex;flex-wrap:wrap;gap:12px 20px;align-items:center;margin-top:28px}.mb-knoepfe .knopf{margin:0}
+.mbx-status{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin:4px 0 20px}
+.mbx-kachel{display:flex;flex-direction:column;gap:6px;padding:16px 18px;border:1px solid var(--linie);border-radius:var(--rund);background:var(--papier);border-top:3px solid var(--linie)}
+.mbx-kachel.gold{border-top-color:var(--gold,#c9a15a)}.mbx-kachel.gut{border-top-color:var(--gut)}.mbx-kachel.zu{border-top-color:var(--warn)}.mbx-kachel.an{border-top-color:var(--blau)}
+.mbx-k-titel{font-size:.82rem;color:var(--schiefer)}.mbx-k-kopf{font-family:var(--kopf);font-size:1.5rem;line-height:1.15}.mbx-k-text{font-size:.9rem;line-height:1.45;color:var(--schiefer)}
+.mbx-rest{display:flex;justify-content:space-between;gap:10px}.mbx-rest b{color:var(--tinte)}
+.mbx-neu-knoepfe{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.mbx-neu-k{display:flex;flex-direction:column;gap:2px;padding:12px 14px;border:1px solid var(--linie);border-radius:10px;text-decoration:none;color:var(--tinte)}.mbx-neu-k:hover{border-color:var(--gold,#c9a15a)}
+.mbx-ergebnisse{margin-top:20px;margin-bottom:20px}
+.mb-h2{font-size:1.3rem;margin:28px 0 12px}.mb-beispiel{margin:18px 0 0}.mb-beispiel img{width:100%;height:auto;display:block;border:1px solid var(--linie);border-radius:var(--rund)}.mb-beispiel figcaption{margin-top:6px}
+.mb-wege{margin:0 0 14px;padding-left:22px;display:grid;gap:8px;max-width:75ch}
+@media (max-width:900px){.mbx-status{grid-template-columns:repeat(2,minmax(0,1fr))}}@media (max-width:520px){.mbx-status,.mbx-neu-knoepfe{grid-template-columns:1fr}}
 .mb-kofi{margin:24px 0 0;padding-top:16px;border-top:1px solid var(--linie);max-width:75ch}
 @media (max-width:760px){.mb-raster{grid-template-columns:1fr}.mb-tab .nur-pc{display:none!important}.mb-tab .nur-mobil{display:block!important}.mb-gross{font-size:2.1rem}}
 /* Felix 15.12.2026: Mein Bereich – Reiter, Kennzahlen, Testhistorie mit Filter und Vergleich */
