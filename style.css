@@ -851,6 +851,7 @@ header nav{-webkit-mask-image:linear-gradient(90deg,#000 82%,transparent);mask-i
 .mx-vergleich table{width:100%;border-collapse:collapse;margin:8px 0 4px}.mx-vergleich th{font-size:.9rem;padding:8px 6px;text-align:center}.mx-vergleich th:first-child{text-align:left}
 .mx-vergleich td{padding:8px 6px;border-top:1px solid var(--linie);text-align:center}.mx-vergleich td:first-child{text-align:left}
 .mx-vergleich th.u,.mx-vergleich td.u{color:var(--gold,#d6aa50);font-weight:700}
+@media(max-width:400px){.mx-vergleich{padding-left:12px;padding-right:12px}.mx-vergleich th,.mx-vergleich td{padding:6px 3px;font-size:.86rem;hyphens:auto;-webkit-hyphens:auto}}
 .rl-stile{-webkit-mask-image:linear-gradient(90deg,#000 88%,transparent);mask-image:linear-gradient(90deg,#000 88%,transparent);padding-right:36px}
 @media (max-width:400px){#rangliste td.mitte,#rangliste th.mitte{padding-left:2px;padding-right:2px}#rangliste td:nth-child(4),#rangliste th:nth-child(4){padding-left:2px;padding-right:4px}#rangliste td:nth-child(4){font-size:.92rem}
 #rangliste .cmdzelle img,#rangliste .cmdzelle .ohnebild{width:30px;height:30px}#rangliste th{font-size:.74rem}#rangliste .stil-zeile{padding-left:38px}}
