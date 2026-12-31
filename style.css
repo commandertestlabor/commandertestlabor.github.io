@@ -481,6 +481,16 @@ border-radius:999px;border:1px solid var(--linie);background:none;color:var(--ti
 .sg-lp small{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;color:var(--schiefer)}.sg-lp i{height:7px;border-radius:4px;background:linear-gradient(90deg,var(--gold) var(--w),color-mix(in srgb,var(--linie) 70%,transparent) var(--w))}
 .sg-lp b{text-align:right;font-variant-numeric:tabular-nums}.sg-lp.ich small,.sg-lp.ich b{color:var(--tinte);font-weight:700}.sg-lp.ich i{background:linear-gradient(90deg,var(--gut,#7fb069) var(--w),color-mix(in srgb,var(--linie) 70%,transparent) var(--w))}
 .sg-lp.raus{opacity:.45}.sg-lp.raus b{color:var(--warn,#d0694e)}
+.sg-wer{display:block;font-size:.72rem;letter-spacing:.04em;color:var(--gold);font-weight:700;margin-bottom:2px}.sg-tut{color:var(--schiefer)}
+.sg-land{font-size:.82rem}.sg-weg{display:inline-block;margin-top:2px;color:var(--warn,#d0694e)}.sg-weg .leise{color:var(--schiefer)}
+.sg-treffer{color:var(--warn,#d0694e)}.sg-raus{font-weight:700;color:var(--warn,#d0694e)}
+.sg-mom{display:block;width:max-content;margin-top:5px;padding:1px 7px;border-radius:999px;font-size:.7rem;font-weight:700;background:color-mix(in srgb,var(--gold) 22%,transparent);color:var(--tinte)}
+.sg-runde.wichtig{border-color:color-mix(in srgb,var(--gold) 60%,var(--linie))}
+.sg-brett{grid-column:1/-1;display:grid;gap:4px;padding-top:8px;border-top:1px dashed var(--linie);font-size:.82rem}
+.sg-brett-t{color:var(--schiefer);font-size:.74rem}.sg-brett-z{display:flex;flex-wrap:wrap;gap:4px;align-items:center}
+.sg-brett-z b{min-width:6.5em;font-weight:600;color:var(--schiefer)}.sg-brett-z.ich b{color:var(--tinte)}
+.sg-chip{padding:1px 7px;border:1px solid var(--linie);border-radius:999px;background:var(--papier);white-space:nowrap}.sg-chip.tok{border-style:dashed}
+.sg-kurz p{margin:.3em 0}
 @media (max-width:760px){.sg-andere:not(:empty){border-top:1px dashed var(--linie);padding-top:6px}.sg-runde{grid-template-columns:1fr;gap:6px}.sg-nr{border-bottom:1px solid var(--linie);padding-bottom:4px}.sg-leben{grid-template-columns:1fr 1fr;column-gap:12px}}.reiter button{white-space:nowrap;flex:none}
 .reiter button{background:none;border:0;border-bottom:3px solid transparent;padding:10px 14px;font:inherit;font-weight:700;
 color:var(--schiefer);cursor:pointer;margin-bottom:-1px}
