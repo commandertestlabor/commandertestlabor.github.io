@@ -491,6 +491,7 @@ border-radius:999px;border:1px solid var(--linie);background:none;color:var(--ti
 .sg-brett-z b{min-width:6.5em;font-weight:600;color:var(--schiefer)}.sg-brett-z.ich b{color:var(--tinte)}
 .sg-chip{padding:1px 7px;border:1px solid var(--linie);border-radius:999px;background:var(--papier);white-space:nowrap}.sg-chip.tok{border-style:dashed}
 .sg-kurz p{margin:.3em 0}
+.sg-platz{margin-top:4px;font-size:.84rem;display:flex;flex-wrap:wrap;gap:2px 10px}.sg-platz .ich{color:var(--gold)}.sg-platz small{color:var(--schiefer)}
 @media (max-width:760px){.sg-andere:not(:empty){border-top:1px dashed var(--linie);padding-top:6px}.sg-runde{grid-template-columns:1fr;gap:6px}.sg-nr{border-bottom:1px solid var(--linie);padding-bottom:4px}.sg-leben{grid-template-columns:1fr 1fr;column-gap:12px}}.reiter button{white-space:nowrap;flex:none}
 .reiter button{background:none;border:0;border-bottom:3px solid transparent;padding:10px 14px;font:inherit;font-weight:700;
 color:var(--schiefer);cursor:pointer;margin-bottom:-1px}
