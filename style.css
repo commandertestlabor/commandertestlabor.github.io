@@ -883,6 +883,17 @@ header nav{-webkit-mask-image:linear-gradient(90deg,#000 82%,transparent);mask-i
 .tt-leiste span.i{background:var(--z);box-shadow:0 0 0 2px var(--tinte);transform:scaleY(1.25)}
 .tt-lab span{font:700 .75rem var(--kopf);text-align:center}
 .tt-kopf p{color:var(--schwach);font-size:.88rem;margin:10px 0 0}
+.tt-zur{display:block;color:inherit;text-decoration:none;border-radius:6px}.tt-zur:hover .tt-leiste span{filter:brightness(1.15)}
+.tt-kopf .tt-kurz a{font-weight:700;white-space:nowrap}.tt-mehr{margin-top:4px;font-size:.85rem;color:var(--schwach)}
+.tt-mehr summary{cursor:pointer;color:var(--schiefer)}.tt-mehr p{margin:6px 0 0}
+.reiter.mehr-r{-webkit-mask-image:linear-gradient(90deg,#000 82%,transparent);mask-image:linear-gradient(90deg,#000 82%,transparent)}
+.reiter.mehr-l.mehr-r{-webkit-mask-image:linear-gradient(90deg,transparent,#000 12%,#000 82%,transparent);mask-image:linear-gradient(90deg,transparent,#000 12%,#000 82%,transparent)}
+.reiter.mehr-l:not(.mehr-r){-webkit-mask-image:linear-gradient(90deg,transparent,#000 12%);mask-image:linear-gradient(90deg,transparent,#000 12%)}
+@media (max-width:640px){.reiter.fest.mehr-r{-webkit-mask-image:linear-gradient(90deg,#000 78%,transparent);mask-image:linear-gradient(90deg,#000 78%,transparent)}
+.banner .rahmen{min-height:170px!important;padding-top:16px;padding-bottom:18px}.banner h1{font-size:1.75rem}
+.tt-kopf{padding:14px 16px}.tt-platz{display:flex;align-items:baseline;justify-content:center;gap:10px;flex-wrap:wrap}.tt-platz b{font-size:2.6rem;display:inline}.tt-platz br{display:none}.tt-platz .stufe{margin-top:0}
+.kopfkarte .kpis.n4 .kpi:nth-child(n+3){grid-column:auto;border-right:1px solid var(--linie)}.kopfkarte .kpis.n4 .kpi:nth-child(2n){border-right:0}.kopfkarte .kpis.n4 .kpi:nth-child(3){border-bottom:0}
+.kopfkarte .kpi small{font-size:.76rem;margin-top:6px}.kopfkarte .kpi dd{font-size:1.25rem}.kopfkarte .platz-kreis svg{width:64px;height:64px}.kopfkarte .platz-kreis{gap:6px}.kopfkarte .platz-liste{font-size:.78rem}}
 .zS{--z:#d9a520}.zA{--z:var(--gut)}.zB{--z:var(--blau)}.zC{--z:var(--schiefer)}.zD{--z:var(--warn)}
 .tt-tab td{padding:7px 8px}.tt-tab tr>td:first-child{border-left:3px solid color-mix(in srgb,var(--z) 70%,transparent)}
 .tt-tab tr.zone td{border-left:0;padding:14px 8px 4px;color:var(--z);font-size:.78rem;font-weight:700;border-bottom:1px solid color-mix(in srgb,var(--z) 45%,transparent)}
